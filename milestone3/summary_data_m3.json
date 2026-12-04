@@ -1,0 +1,69 @@
+{
+  "evr_2": [
+    0.15522886342701975,
+    0.12794507385539525
+  ],
+  "evr_2_total": 0.283173937282415,
+  "evr_3": [
+    0.15522886342701975,
+    0.12794507385539525,
+    0.11828396322454378
+  ],
+  "evr_3_total": 0.4014579005069588,
+  "results": [
+    {
+      "Model": "GaussianNB (M2: No PCA)",
+      "Accuracy": 0.8247,
+      "Macro Precision": 0.7365,
+      "Macro Recall": 0.6482,
+      "Macro F1": 0.6722,
+      "Class 0 F1": 0.8958,
+      "Class 1 F1": 0.4486
+    },
+    {
+      "Model": "GaussianNB (M3: 2-Comp PCA)",
+      "Accuracy": 0.7967,
+      "Macro Precision": 0.3983,
+      "Macro Recall": 0.5,
+      "Macro F1": 0.4434,
+      "Class 0 F1": 0.8868,
+      "Class 1 F1": 0.0
+    },
+    {
+      "Model": "GaussianNB (M3: 3-Comp PCA)",
+      "Accuracy": 0.7967,
+      "Macro Precision": 0.3983,
+      "Macro Recall": 0.5,
+      "Macro F1": 0.4434,
+      "Class 0 F1": 0.8868,
+      "Class 1 F1": 0.0
+    },
+    {
+      "Model": "Decision Tree (M2: No PCA)",
+      "Accuracy": 0.8673,
+      "Macro Precision": 0.8158,
+      "Macro Recall": 0.7421,
+      "Macro F1": 0.7696,
+      "Class 0 F1": 0.9197,
+      "Class 1 F1": 0.6195
+    },
+    {
+      "Model": "Decision Tree (M3: 2-Comp PCA)",
+      "Accuracy": 0.798,
+      "Macro Precision": 0.6633,
+      "Macro Recall": 0.5375,
+      "Macro F1": 0.5252,
+      "Class 0 F1": 0.8851,
+      "Class 1 F1": 0.1653
+    },
+    {
+      "Model": "Decision Tree (M3: 3-Comp PCA)",
+      "Accuracy": 0.7953,
+      "Macro Precision": 0.6411,
+      "Macro Recall": 0.5248,
+      "Macro F1": 0.5023,
+      "Class 0 F1": 0.8842,
+      "Class 1 F1": 0.1203
+    }
+  ]
+}
