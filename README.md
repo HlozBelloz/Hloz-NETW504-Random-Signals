@@ -8,10 +8,19 @@
   - Malak Sherif Mohamed (ID: 64-10784)
   - Suhad Eyhab Rasheed (ID: 64-31506)
   - Sama Ismael Ahel (ID: 64-19880)
-- **Active Task**: Milestone 2 - Bayesian Estimation and Machine Learning
+- **Active Task**: Milestones 2 & 3 Combined Final Submission & Oral Defense (Bayesian Estimation, Machine Learning & PCA)
 
 ## Folder Structure
 - **GitHub Repository**: [https://github.com/HlozBelloz/Hloz-NETW504-Random-Signals](https://github.com/HlozBelloz/Hloz-NETW504-Random-Signals)
+- `final submission/`: Ready-to-submit official deliverables for the Google Form & defense.
+  - `Hloz_M3.ipynb`: Combined Milestones 2 & 3 executed Jupyter Notebook (21/21 cells executed, interactive 3D Plotly saved).
+  - `Hloz_M3_Report.pdf`: Concise 2-page Milestone 3 PCA report (≤ 3-page limit, 1.54 MB).
+  - `Hloz_M2_M3_Presentation.pptx`: 14-slide 10-minute 4-pillar defense presentation (definitions, derivations, exact code cells, empirical what-if sensitivity, timed speaker notes).
+  - `SUBMISSION_INFO.txt`: Form copy-paste cheat sheet and direct public `.ipynb` link.
+- `presentation/`: Source generators and final defense materials.
+  - `Hloz_M2_M3_Presentation.pptx`: 14-slide defense deck (`create_presentation.py`).
+  - `Hloz_M2_M3_TA_Oral_Exam_10Min.pdf`: 10-minute timed TA Oral Exam Q&A guide (`create_ta_oral_exam_pdf.py`).
+- `milestone3/` & `m3 submit/`: Milestone 3 PCA scripts, figures, combined notebook, 2-page report, and explanation PDFs (`Hloz_M3_Code_Explanation.pdf`, `Hloz_M3_Project_and_Report_Walkthrough.pdf`, `Hloz_M3_Evaluation_Questions_and_Answers.pdf`).
 - `milestone 2/`: Working directory for Milestone 2 code, notebooks, assets, and report.
   - `Hloz_M2.ipynb`: Fully executed Jupyter Notebook with saved outputs and detailed explanations.
   - `Hloz_M2_Report.pdf`: 6-page comprehensive academic PDF report.
