@@ -213,7 +213,7 @@ print("Dataset Partitioning Summary:")
 display(split_summary.round(2))
 """))
 
-cells.append(nbf.v4.new_markdown_cell("""### 1.3 Preprocessing Pipeline (Fitted on Training Data ONLY)
+cells.append(nbf.v4.new_markdown_cell(r"""### 1.3 Preprocessing Pipeline (Fitted on Training Data ONLY)
 
 #### Data Leakage Prevention:
 A fundamental principle in signal processing and statistical machine learning is preventing **data leakage**. Information from the validation or test sets (such as feature means, variances, or category encodings) must NEVER be seen during model training or parameter estimation.
@@ -285,7 +285,7 @@ print(f"  X_test:  {X_test.shape}")
 # ==============================================================================
 # SECTION 2: BAYESIAN ESTIMATION
 # ==============================================================================
-cells.append(nbf.v4.new_markdown_cell("""## 2. Bayesian Estimation (Direct Bayes' Theorem from Scratch)
+cells.append(nbf.v4.new_markdown_cell(r"""## 2. Bayesian Estimation (Direct Bayes' Theorem from Scratch)
 
 ### 2.1 Theoretical Foundations of Bayesian Decision Theory
 
@@ -338,7 +338,7 @@ print(f"Class 1 Count (Churned):   {N_class_1} -> P(Y=1) = {prior_1:.4f} ({prior
 print(f"Class Imbalance Ratio:     {N_class_0 / N_class_1:.2f} to 1 (Stayed vs Churned)")
 """))
 
-cells.append(nbf.v4.new_markdown_cell("""### 2.2 Discussion: Effect of Data Rebalancing on Class Priors
+cells.append(nbf.v4.new_markdown_cell(r"""### 2.2 Discussion: Effect of Data Rebalancing on Class Priors
 
 > **Discussion on Rebalancing Training Data:**  
 > If techniques like SMOTE (Synthetic Minority Over-sampling Technique) or random undersampling are applied to balance the training data to a 50/50 distribution, the empirical training prior becomes:
@@ -472,7 +472,7 @@ print("\\nFirst 10 Rows of Posterior Table:")
 display(df_all_posteriors.head(10))
 """))
 
-cells.append(nbf.v4.new_markdown_cell("""### 2.3 Analysis of Dr. Elshabrawy's Note: Conditional Independence Violation
+cells.append(nbf.v4.new_markdown_cell(r"""### 2.3 Analysis of Dr. Elshabrawy's Note: Conditional Independence Violation
 
 > **Dr. Note Review & Critical Analysis:**  
 > *"This assumes conditional independence; highly correlated features may violate it."*  
@@ -598,7 +598,7 @@ print(f"Sum of Posteriors:     {final_p0 + final_p1:.4f}")
 print(f"MAP Classification:    Predicted Class = {1 if final_p1 > final_p0 else 0} | Actual Class = {worked_raw['Exited']}")
 """))
 
-cells.append(nbf.v4.new_markdown_cell("""> **How Features Updated the Prior for Sample 5750:**  
+cells.append(nbf.v4.new_markdown_cell(r"""> **How Features Updated the Prior for Sample 5750:**  
 > 1. The customer started with a strong prior favoring staying: $P(Y=0) = 79.63\%$ vs $P(Y=1) = 20.37\%$.  
 > 2. The evidence provided by the customer's features radically altered this belief:  
 >    - **`NumOfProducts = 3` (Scaled value = 2.54):** Likelihood Ratio = **14.28**. Customers with 3 products churn at an overwhelmingly high rate in bank historical data.  
@@ -610,7 +610,7 @@ cells.append(nbf.v4.new_markdown_cell("""> **How Features Updated the Prior for 
 # ==============================================================================
 # SECTION 3: BAYESIAN MACHINE LEARNING - NAIVE BAYES
 # ==============================================================================
-cells.append(nbf.v4.new_markdown_cell("""## 3. Bayesian Machine Learning – Naive Bayes
+cells.append(nbf.v4.new_markdown_cell(r"""## 3. Bayesian Machine Learning – Naive Bayes
 
 ### 3.1 Model Justification (`GaussianNB`)
 In Section 2, we formulated the manual Bayesian estimator under the assumption of univariate Gaussian feature densities. In scikit-learn, the corresponding estimator is `GaussianNB`.
@@ -637,7 +637,7 @@ if max_abs_diff < 1e-10:
     print("SUCCESS: Manual Bayes from scratch and scikit-learn's GaussianNB are mathematically identical!")
 """))
 
-cells.append(nbf.v4.new_markdown_cell("""### 3.2 Model-Estimated Probabilities for the 20 Example Test Samples
+cells.append(nbf.v4.new_markdown_cell(r"""### 3.2 Model-Estimated Probabilities for the 20 Example Test Samples
 We now plot the model-estimated probability of **EVERY class** ($P(Y=0 \mid X)$ and $P(Y=1 \mid X)$) for the **exact same 20 test samples** analyzed in Section 2, displaying the 0.5 decision threshold.
 """))
 
@@ -678,7 +678,7 @@ plt.tight_layout()
 plt.show()
 """))
 
-cells.append(nbf.v4.new_markdown_cell("""> **Observation (20-Sample Probability Plot):**  
+cells.append(nbf.v4.new_markdown_cell(r"""> **Observation (20-Sample Probability Plot):**  
 > - For actual Class 0 samples (IDs 9161 through 3550, left half), the model overwhelmingly predicts $P(Y=0 \mid X) > 0.70$, showing strong confident predictions for loyal customers.
 > - For actual Class 1 samples (IDs 5750 through 3531, right half), several samples (like 5750, 1305, 3531) clearly cross the 0.5 decision threshold and are correctly identified as churners. However, a few borderline samples remain below 0.5 due to the conservative ~80% prior favoring staying, demonstrating why Naive Bayes experiences moderate recall on the minority class.
 """))
@@ -686,7 +686,7 @@ cells.append(nbf.v4.new_markdown_cell("""> **Observation (20-Sample Probability 
 # ==============================================================================
 # SECTION 4: CONVENTIONAL MACHINE LEARNING
 # ==============================================================================
-cells.append(nbf.v4.new_markdown_cell("""## 4. Conventional Machine Learning (Decision Tree & Logistic Regression)
+cells.append(nbf.v4.new_markdown_cell(r"""## 4. Conventional Machine Learning (Decision Tree & Logistic Regression)
 
 To benchmark our Bayesian model, we implement two distinct conventional classifiers on the exact same training split:
 
@@ -782,7 +782,7 @@ best_lr_model.fit(X_train, y_train)
 # ==============================================================================
 # SECTION 5: EVALUATION AND COMPARISON
 # ==============================================================================
-cells.append(nbf.v4.new_markdown_cell("""## 5. Evaluation and Comparison on the Untouched Test Set
+cells.append(nbf.v4.new_markdown_cell(r"""## 5. Evaluation and Comparison on the Untouched Test Set
 
 ### 5.1 Why Accuracy is Misleading under Class Imbalance
 In our test set of 1,500 customers:
@@ -919,7 +919,7 @@ cells.append(nbf.v4.new_markdown_cell("""### 5.2 In-Depth Discussion of Model Re
 # ==============================================================================
 # SECTION 6: CONCLUSION & SUMMARY OF LEARNINGS
 # ==============================================================================
-cells.append(nbf.v4.new_markdown_cell("""## 6. Milestone 2 Conclusions & Key Learnings
+cells.append(nbf.v4.new_markdown_cell(r"""## 6. Milestone 2 Conclusions & Key Learnings
 
 1. **Rigorous Data Hygiene:** Dividing into stratified 70% Train, 15% Validation, and 15% Test splits and strictly fitting all preprocessing (imputation, encoding, scaling) on the training set completely eliminated data leakage.
 2. **Bayesian Decision Theory in Action:** We successfully computed empirical priors ($P(Y=0) \approx 79.6\%, P(Y=1) \approx 20.4\%$) and calculated exact posterior probabilities directly from Bayes' Theorem.
