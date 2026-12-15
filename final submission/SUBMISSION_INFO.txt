@@ -1,0 +1,16 @@
+NETW504 Random Signals & Noise — Milestone 3 Final Submission Cheat Sheet
+=========================================================================
+
+1. team name *
+   Hloz
+
+2. report max 3 pages *
+   Upload file: E:\University\random signals\final submission\Hloz_M3_Report.pdf
+   (Verified: 2 pages, 1.54 MB — strictly within max 3 pages & max 10 MB)
+
+3. notebook link (.ipynb) *
+   GitHub Link (ends in .ipynb, public repo, fully executed M2 + M3):
+   https://github.com/HlozBelloz/Hloz-NETW504-Random-Signals/blob/main/m3%20submit/Hloz_M3.ipynb
+
+   (Local backup file if uploading to Google Drive / Colab instead):
+   E:\University\random signals\final submission\Hloz_M3.ipynb
